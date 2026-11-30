@@ -236,6 +236,7 @@
 |1021|[Remove Outermost Parentheses](https://leetcode.com/problems/remove-outermost-parentheses)|$\color{green}{\textsf{Easy}}$||  
 |1029|[Two City Scheduling](https://leetcode.com/problems/two-city-scheduling)|$\color{orange}{\textsf{Medium}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/1029.two_city_scheduling/main.go)|  
 |1045|[Customers Who Bought All Products](https://leetcode.com/problems/customers-who-bought-all-products)|$\color{orange}{\textsf{Medium}}$|[MySQL](https://github.com/xxxVitoxxx/leetcode/blob/main/1045.customers_who_bought_all_products/main.sql)|  
+|1046|[Last Stone Weight](https://leetcode.com/problems/last-stone-weight)|$\color{green}{\textsf{Easy}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/1046.last_stone_weight/main.go)|  
 |1047|[Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string)|$\color{green}{\textsf{Easy}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/1047.remove_all_adjacent_duplicates_in_string/main.go)|
 |1056|[Confusing Number :lock:](https://leetcode.com/problems/confusing-number)|$\color{green}{\textsf{Easy}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/1056.confusing_number/main.go)|
 |1068|[Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i)|$\color{green}{\textsf{Easy}}$|[MySQL](https://github.com/xxxVitoxxx/leetcode/blob/main/1068.product_sales_analysis_I/main.sql)|  
