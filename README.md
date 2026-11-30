@@ -199,6 +199,7 @@
 |610|[Triangle Judgement](https://leetcode.com/problems/triangle-judgement)|$\color{green}{\textsf{Easy}}$|[MySQL](https://github.com/xxxVitoxxx/leetcode/blob/main/610.triangle_judgement/main.sql)|  
 |619|[Biggest Single Number](https://leetcode.com/problems/biggest-single-number)|$\color{green}{\textsf{Easy}}$|[MySQL](https://github.com/xxxVitoxxx/leetcode/blob/main/619.biggest_single_number/main.sql)|  
 |620|[Not Boring Movies](https://leetcode.com/problems/not-boring-movies)|$\color{green}{\textsf{Easy}}$|[MySQL](https://github.com/xxxVitoxxx/leetcode/blob/main/620.not_boring_movies/main.sql)|  
+|621|[Task Scheduler](https://leetcode.com/problems/task-scheduler)|$\color{orange}{\textsf{Medium}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/621.task_scheduler/main.go)|  
 |624|[Maximum Distance in Arrays :lock:](https://leetcode.com/problems/maximum-distance-in-arrays)|$\color{orange}{\textsf{Medium}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/624.maximum_distance_in_arrays/main.go)|
 |626|[Exchange Seats](https://leetcode.com/problems/exchange-seats)|$\color{orange}{\textsf{Medium}}$|[MySQL](https://github.com/xxxVitoxxx/leetcode/blob/main/626.exchange_seats/main.sql)|  
 |643|[Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i)|$\color{green}{\textsf{Easy}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/643.maximum_average_subarray_I/main.go)|
