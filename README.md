@@ -66,7 +66,7 @@
 |90|[Subsets II](https://leetcode.com/problems/subsets-ii)|$\color{orange}{\textsf{Medium}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/90.subsets_II/main.go)|  
 |91|[Decode Ways](https://leetcode.com/problems/decode-ways)|$\color{orange}{\textsf{Medium}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/91.decode_ways/main.go)|  
 |92|[Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii)|$\color{orange}{\textsf{Medium}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/92.reverse_linked_list_II/main.go)|  
-|94|[Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal)|$\color{green}{\textsf{Easy}}$||
+|94|[Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal)|$\color{green}{\textsf{Easy}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/94.binary_tree_inorder_traversal/main.go)|  
 |97|[Interleaving String](https://leetcode.com/problems/interleaving-string)|$\color{orange}{\textsf{Medium}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/97.interleaving_string/main.go)|  
 |98|[Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree)|$\color{orange}{\textsf{Medium}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/98.validate_binary_search_tree/main.go)|
 |100|[Same Tree](https://leetcode.com/problems/same-tree)|$\color{green}{\textsf{Easy}}$|[GO](https://github.com/xxxVitoxxx/leetcode/blob/main/100.same_tree/main.go)|
