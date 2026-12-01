@@ -23,6 +23,11 @@ func TestLeastInterval(t *testing.T) {
 		tasks:    []byte{'A', 'A', 'A', 'B', 'B', 'B'},
 		n:        3,
 		expected: 10,
+	}, {
+		name:     "example4",
+		tasks:    []byte{'B', 'C', 'D', 'A', 'A', 'A', 'A', 'G'},
+		n:        1,
+		expected: 8,
 	}}
 
 	for _, tt := range tests {
