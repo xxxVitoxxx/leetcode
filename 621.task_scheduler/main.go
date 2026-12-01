@@ -106,5 +106,5 @@ func (h *maxHeap) Less(i, j int) bool {
 }
 
 func (h *maxHeap) Swap(i, j int) {
-	(*h)[i], (*h)[j] = (*h)[i], (*h)[j]
+	(*h)[i], (*h)[j] = (*h)[j], (*h)[i]
 }
