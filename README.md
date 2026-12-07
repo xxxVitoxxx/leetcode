@@ -230,6 +230,7 @@
 |925|[Long Pressed Name](https://leetcode.com/problems/long-pressed-name)|$\color{green}{\textsf{Easy}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/925.long_pressed_name/main.go)|
 |933|[Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls)|$\color{green}{\textsf{Easy}}$||
 |942|[DI String Match](https://leetcode.com/problems/di-string-match)|$\color{green}{\textsf{Easy}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/942.DI_string_match/main.go)|
+|973|[K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin)|$\color{orange}{\textsf{Medium}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/973.k_closest_points_to_origin/main.go)|  
 |977|[Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array)|$\color{green}{\textsf{Easy}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/977.squares_of_a_sorted_array/main.go)|
 |981|[Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store)|$\color{orange}{\textsf{Medium}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/981.time_based_key_value_store/main.go)|  
 |994|[Rotting Oranges](https://leetcode.com/problems/rotting-oranges)|$\color{orange}{\textsf{Medium}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/994.rotting_oranges/main.go)|
