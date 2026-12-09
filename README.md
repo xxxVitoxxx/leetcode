@@ -176,6 +176,7 @@
 |457|[Circular Array Loop](https://leetcode.com/problems/circular-array-loop)|$\color{orange}{\textsf{Medium}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/457.circular_array_loop/main.go)|  
 |489|[Robot Room Cleaner :lock:](https://leetcode.com/problems/robot-room-cleaner)|$\color{red}{\textsf{Hard}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/489.robot_room_cleaner/main.go)|  
 |490|[The Maze :lock:](https://leetcode.com/problems/the-maze)|$\color{orange}{\textsf{Medium}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/490.the_maze/main.go)|  
+|494|[Target Sum](https://leetcode.com/problems/target-sum)|$\color{orange}{\textsf{Medium}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/494.target_sum/main.go)|  
 |496|[Next Greater Element I](https://leetcode.com/problems/next-greater-element-i)|$\color{green}{\textsf{Easy}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/496.next_greater_element_I/main.go)|
 |509|[Fibonacci Number](https://leetcode.com/problems/fibonacci-number)|$\color{green}{\textsf{Easy}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/509.fibonacci_number/main.go)|   
 |518|[Coin Change II](https://leetcode.com/problems/coin-change-ii)|$\color{orange}{\textsf{Medium}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/518.coin_change_II/main.go)|  
