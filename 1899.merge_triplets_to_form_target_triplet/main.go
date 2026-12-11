@@ -20,3 +20,22 @@ func mergeTriplets(triplets [][]int, target []int) bool {
 
 	return found[0] && found[1] && found[2]
 }
+
+// time complexity: O(N)
+// space complexity: O(1)
+func mergeTriplets2(triplets [][]int, target []int) bool {
+	var found [3]bool
+	for _, triple := range triplets {
+		if triple[0] > target[0] || triple[1] > target[1] || triple[2] > target[2] {
+			continue
+		}
+
+		for i := range found {
+			if triple[i] == target[i] {
+				found[i] = true
+			}
+		}
+	}
+
+	return found[0] && found[1] && found[2]
+}
