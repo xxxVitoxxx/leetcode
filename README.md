@@ -167,6 +167,7 @@
 |408|[Valid Word Abbreviation :lock:](https://leetcode.com/problems/valid-word-abbreviation)|$\color{green}{\textsf{Easy}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/408.valid_word_abbreviation/main.go)|
 |412|[Fizz Buzz](https://leetcode.com/problems/fizz-buzz)|$\color{green}{\textsf{Easy}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/412.fizz_buzz/main.go)|
 |415|[Add Strings](https://leetcode.com/problems/add-strings)|$\color{green}{\textsf{Easy}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/415.add_strings/main.go)|
+|416|[Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum)|$\color{orange}{\textsf{Medium}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/416.partition_equal_subset_sum/main.go)|  
 |417|[Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow)|$\color{orange}{\textsf{Medium}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/417.pacific_atlantic_water_flow/main.go)|  
 |424|[Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement)|$\color{orange}{\textsf{Medium}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/424.longest_repeating_character_replacement/main.go)|  
 |435|[Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals)|$\color{orange}{\textsf{Medium}}$|[Go](https://github.com/xxxVitoxxx/leetcode/blob/main/435.non_over_lapping_intervals/main.go)|  
