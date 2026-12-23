@@ -29,8 +29,6 @@ func TestDesignTwitter(t *testing.T) {
 	})
 
 	t.Run("example2", func(t *testing.T) {
-		// ["Twitter","postTweet","postTweet","postTweet","postTweet","postTweet","postTweet","postTweet","postTweet","postTweet","postTweet","postTweet","getNewsFeed"]
-		// [[],[1,5],[1,3],[1,101],[1,13],[1,10],[1,2],[1,94],[1,505],[1,333],[1,22],[1,11],[1]]
 		twitter := Constructor()
 		twitter.PostTweet(1, 5)
 		twitter.PostTweet(1, 3)
@@ -46,6 +44,17 @@ func TestDesignTwitter(t *testing.T) {
 		twitterIds := twitter.GetNewsFeed(1)
 		if !reflect.DeepEqual(twitterIds, []int{11, 22, 333, 505, 94, 2, 10, 13, 101, 3}) {
 			t.Errorf("got %v, want %v", twitterIds, []int{11, 22, 333, 505, 94, 2, 10, 13, 101, 3})
+		}
+	})
+
+	t.Run("example3", func(t *testing.T) {
+		twitter := Constructor()
+		twitter.PostTweet(1, 10)
+		twitter.PostTweet(1, 11)
+		twitter.Follow(1, 2)
+		twitterIds := twitter.GetNewsFeed(1)
+		if !reflect.DeepEqual(twitterIds, []int{11, 10}) {
+			t.Errorf("got %v, want %v", twitterIds, []int{11, 10})
 		}
 	})
 }
