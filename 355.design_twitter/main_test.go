@@ -52,6 +52,7 @@ func TestDesignTwitter(t *testing.T) {
 		twitter.PostTweet(1, 10)
 		twitter.PostTweet(1, 11)
 		twitter.Follow(1, 2)
+		twitter.Follow(1, 1)
 		twitterIds := twitter.GetNewsFeed(1)
 		if !reflect.DeepEqual(twitterIds, []int{11, 10}) {
 			t.Errorf("got %v, want %v", twitterIds, []int{11, 10})
