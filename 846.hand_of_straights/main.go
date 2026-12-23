@@ -39,7 +39,7 @@ func (h *minHeap) Pop() any {
 	return value
 }
 
-// time complexity: O(N log N)
+// time complexity: O(N² log N)
 // space complexity: O(N)
 func isNStraightHand(hand []int, groupSize int) bool {
 	if len(hand)%groupSize != 0 {
@@ -99,6 +99,46 @@ func isNStraightHand2(hand []int, groupSize int) bool {
 			}
 
 			countMap[card+gs]--
+		}
+	}
+
+	return true
+}
+
+// time complexity: O(N log N)
+// space complexity: O(N)
+func isNStraightHand3(hand []int, groupSize int) bool {
+	if len(hand)%groupSize != 0 {
+		return false
+	}
+
+	countMap := make(map[int]int)
+	for _, card := range hand {
+		countMap[card]++
+	}
+
+	mh := &minHeap{}
+	for card := range countMap {
+		*mh = append(*mh, card)
+	}
+
+	heap.Init(mh)
+
+	for mh.Len() > 0 {
+		start := mh.Peek()
+		for card := start; card < start+groupSize; card++ {
+			if countMap[card] == 0 {
+				return false
+			}
+
+			countMap[card]--
+			if countMap[card] == 0 {
+				if card != mh.Peek() {
+					return false
+				}
+
+				heap.Pop(mh)
+			}
 		}
 	}
 
