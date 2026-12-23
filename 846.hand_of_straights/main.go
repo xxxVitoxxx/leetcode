@@ -1,6 +1,9 @@
 package main
 
-import "container/heap"
+import (
+	"container/heap"
+	"slices"
+)
 
 type minHeap []int
 
@@ -65,6 +68,37 @@ func isNStraightHand(hand []int, groupSize int) bool {
 
 		for _, t := range temp {
 			heap.Push(mh, t)
+		}
+	}
+
+	return true
+}
+
+// time complexity: O(N log N)
+// space complexity: O(N)
+func isNStraightHand2(hand []int, groupSize int) bool {
+	if len(hand)%groupSize != 0 {
+		return false
+	}
+
+	slices.Sort(hand)
+
+	countMap := make(map[int]int)
+	for _, card := range hand {
+		countMap[card]++
+	}
+
+	for _, card := range hand {
+		if countMap[card] == 0 {
+			continue
+		}
+
+		for gs := range groupSize {
+			if countMap[card+gs] == 0 {
+				return false
+			}
+
+			countMap[card+gs]--
 		}
 	}
 
